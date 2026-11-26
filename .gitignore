@@ -1,0 +1,36 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node and generated frontend output
+node_modules/
+frontend/build/
+frontend/coverage/
+.pnp.*
+
+# Local database and SQLite sidecars
+research_history.db
+research_history.db-*
+*.sqlite
+*.sqlite3
+
+# Logs and local OS files
+*.log
+build_log.txt
+**/build_log.txt
+.DS_Store
+Thumbs.db

@@ -1,0 +1,41 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+.pnp.*
+
+# testing
+/coverage
+
+# production
+/build
+
+# local environment variables
+.env
+.env.*
+!.env.example
+
+# Python artifacts if backend files are added to this repository
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# misc
+.DS_Store
+Thumbs.db
+
+# generated logs
+*.log
+build_log.txt
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
